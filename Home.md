@@ -2,13 +2,13 @@ nuemannの使い方、gitの使い方、編集の際の注意点などを公開�
 
 ## Atomの使い方について
 - [Atomについて](about_atom)
-- Atomのインストール方法
-- first-atom-package
-- Atom packagesのデバッグ方法
+- [Atomのインストール方法](how_to_install_atom_package)
+- [first-atom-package](first_atom_package)
+- [packagesのデバッグ方法](how_to_debug_atom_package)
 
 ## Coffeescriptについて
-- Coffeescriptについて
+- [Coffeescriptについて](about_coffeescript)
 - 文法
 
 ## gitについて
-- gitの例
+- [gitの例](git_examples)
